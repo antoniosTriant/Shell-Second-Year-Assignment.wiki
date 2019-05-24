@@ -72,3 +72,32 @@ In case of Exit, the program terminates.
 </ol>
 <p></p>
 <p>Selecting the Archive Directory menu, prompts to a different menu. Instructions are given to the user as to what he must have prepared in order to proceed. The instructions are displayed below:</p>
+![](https://github.com/antoniosTriant/BASH-Second-Year-Assignment/blob/master/Screenshot_1.jpg)
+
+<p>The user should have the path to the directory that he would like to back up in a text file ready to be copied into the prompt.</p>
+<p>Also, he should have the path of the directory he would like the backed up files to be placed.</p>
+<p>The user can navigate to the directory he would like to get the path for and press &ldquo;pwd&rdquo; through the terminal. This will print the path to the screen which he can later when requested, copy and paste into the terminal.</p>
+<p><em>None of the paths should have slashes in the end.</em></p>
+<p>The user must also know the format of the date that he would like to initiate a backup scheduled job. More specifically, the user has two choices as in saving their directory:</p>
+<ol>
+<li style="text-indent: -.25in;">Set in date/time</li>
+<li style="text-indent: -.25in;">Set a time interval</li>
+</ol>
+<p>The first option will prompt the user to input a date that he would like the backup to happen. This option is used to initiate less frequent jobs. The structure of this options is displayed below:</p>
+<p>&nbsp;</p>
+<p><em>Insert the month from 1 to 12</em></p>
+<p><em>Insert the day of the month from 1 to 31</em></p>
+<p><em>Insert the hour from 0 to 23</em></p>
+<p><em>Insert the minute from 0 to 59</em></p>
+<p><em>&nbsp;</em></p>
+<p>It is closer to the human representation of time as if someone would say &ldquo;I will do that task in September the 4<sup>th</sup> at 10:30 in the morning!&rdquo;</p>
+<p>The second option is for more frequent jobs, as it prompts the user for a time interval an not a date. For example, if a user would like a backup to happen every 5 minutes or every 2 days.</p>
+<p>&nbsp;</p>
+<p><em>Minutes &ndash; Can convert minutes up to 24 hours</em></p>
+<p><em>Hours &ndash; Can convert hours up to 30 days</em></p>
+<p><em>Days &ndash; Can convert days up to 12 months</em></p>
+<p><em>&nbsp;</em></p>
+<p>Every option can convert what amount of time is inserted to it to the total time. For example, if the user selects to insert 560 minutes, the program will calculate that in 9 hours and 33 minutes, or if the user inserts 76 days, the program will convert that to 2 months and 6 days.</p>
+<p>After this part is concluded, the script asks the user if he would like the directory to be replaced or if a new one should be created every time the backup happens.</p>
+<p>Finally, a message notifies the user about the state of the process, if it was completed successfully or not.</p>
+<p><span style="font-size: 11.0pt; line-height: 107%; font-family: 'Calibri',sans-serif;">The user <strong><em>must </em></strong>press OK to this message in order for the cron job to be added. </span></p>
