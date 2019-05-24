@@ -1,4 +1,5 @@
-# BASH Second Year Assignment
+
+# Shell Second Year Assignment
 This repository contains three Shell scripts as part of the second year, second semester Operating Systems module assignment. 
 The user guides of all three scripts are displayed below.
 
@@ -7,6 +8,8 @@ The user guides of all three scripts are displayed below.
 ## Area.bash
 
 ***
+A shell script to prompt the user for two numbers, representing width and height of a rectangle in cm, and display the area of the rectangle both in square centimetres and in square inches.
+<br><br>
 After the user starts the program, the program immediately welcomes the user and displays the options, these are, to calculate an area or exit. <br>
 The first option prompts the user for input of width and height. 
 Exit, terminates the script. <br>
@@ -19,6 +22,7 @@ When the user inputs it, then the program displays the result in square inches a
 ## Sales.bash
 
 ***
+A Linux Bash shell script to compute the bonus for a salesperson by employing bubblesort. <br><br>
 
 As a prerequisite, the file named “records.txt” must be in the same directory that the script is in, in order to retrieve existing records. If it’s not there, then when the user tries to save new records, a new file will be created.
 The user can:<br>
@@ -42,6 +46,8 @@ In case of Exit, the program terminates.
 ## Manage.bash
 
 ***
+A shell script (using the tar command) which allows a Manager to add new users to a system and archives all the files in a chosen directory which have been modified recently. Crontab has been used to schedule the backup.<br><br>
+
 <p>The user is prompted to select between the two main menus: the user management or the file archiver.&nbsp;</p>
 <p>Selecting the user/group management, prompts the user to select which functionality he wants to initiate. The functionalities of this part of the program are described below.</p>
 <p></p>
